@@ -1,0 +1,94 @@
+
+    /* Importamos una fuente moderna */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+    body {
+        background-color: #f0f2f5;
+        font-family: 'Inter', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .dashboard-container {
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        text-align: center;
+        max-width: 400px;
+        width: 90%;
+        transition: transform 0.3s ease;
+    }
+
+    .dashboard-container:hover {
+        transform: translateY(-5px);
+    }
+
+    h2 {
+        color: #1a1a1a;
+        margin-bottom: 25px;
+        font-weight: 600;
+    }
+
+    .user-info {
+        background: #f8fafc;
+        padding: 25px;
+        border-radius: 12px;
+        border: 1px solid #e2e8f0;
+        margin: 20px 0;
+        text-align: center;
+    }
+
+    .user-info p {
+        margin: 8px 0;
+        color: #475569;
+        font-size: 0.95rem;
+    }
+
+    .user-info strong {
+        color: #1e293b;
+    }
+
+
+    .user-avatar {
+        width: 60px;
+        height: 60px;
+        background: #4f46e5;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        margin: 0 auto 15px;
+        font-size: 1.5rem;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    .logout-btn {
+        display: inline-block;
+        background: #ef4444;
+        color: white;
+        padding: 12px 24px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: all 0.2s ease;
+        border: none;
+        cursor: pointer;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .logout-btn:hover {
+        background: #dc2626;
+        box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+    }
+
+    .logout-btn:active {
+        transform: scale(0.98);
+    }
